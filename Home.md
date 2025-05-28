@@ -2,6 +2,9 @@
 
 SpliceRead is a deep learning framework for splice site classification with a focus on rare non-canonical sites.
 
+![Figure1](https://github.com/user-attachments/assets/d46055ef-ed8b-46d5-bf2d-9a13c803076d)
+
+
 ### 📌 Quick Links
 - [Setup Guide](./Setup-Guide)
 - [Script Usage](./Script-Usage)
