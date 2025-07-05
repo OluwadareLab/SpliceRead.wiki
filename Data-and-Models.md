@@ -20,17 +20,17 @@ Download and extract `SpliceRead_Files.zip` to obtain:
 ## 📁 Data Structure
 
 ```
-data/
+data_600bp/
 └── train/
     └── POS/
         ├── ACC/
         │   ├── CAN/            # Canonical acceptor sequences
         │   ├── NC/             # Non-canonical acceptor sequences
-        │   └── ADASYN_SYN/     # Synthetic acceptor sequences (ADASYN-based)
+        │   └── ADASYN/     # Synthetic acceptor sequences (ADASYN-based)
         └── DON/
             ├── CAN/            # Canonical donor sequences
             ├── NC/             # Non-canonical donor sequences
-            └── ADASYN_SYN/     # Synthetic donor sequences (ADASYN-based)
+            └── ADASYN/     # Synthetic donor sequences (ADASYN-based)
 
 └── test/
     └── POS/
@@ -38,7 +38,7 @@ data/
         └── DON/
 ```
 
-Each file in `CAN`, `NC`, and `ADASYN_SYN` is a `.txt` file containing a DNA sequence of length 600.
+Each file in `CAN`, `NC`, and `ADASYN` is a `.txt` file containing a DNA sequence of length 600.
 
 ---
 
