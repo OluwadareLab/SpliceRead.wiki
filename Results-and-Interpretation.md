@@ -52,10 +52,10 @@
 <p><strong>Location</strong>:</p>
 <ul>
 <li>
-<p><code inline="">data/train/POS/ACC/ADASYN_SYN</code></p>
+<p><code inline="">data/train/POS/ACC/ADASYN/ADASYN_*</code></p>
 </li>
 <li>
-<p><code inline="">data/train/POS/DON/ADASYN_SYN</code></p>
+<p><code inline="">data/train/POS/DON/ADASYN/ADASYN_*/code></p>
 </li>
 </ul>
 </li>
