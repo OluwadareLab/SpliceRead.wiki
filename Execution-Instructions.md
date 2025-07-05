@@ -67,7 +67,7 @@ python3 scripts/evaluation/run_evaluation.py \
 
 ---
 
-### 2.`Visualization`
+### 2. `Visualization`
 **Purpose**: Visualizes GC/AT nucleotide content using scatter plots.
 
 To visualize GC/AT nucleotide content, first we have to generate synthetic sequences using ADASYN. Synthetic data is already provided in zenodo archive you can use that as well.
