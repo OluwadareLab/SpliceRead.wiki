@@ -21,21 +21,26 @@ Download and extract `SpliceRead_Files.zip` to obtain:
 
 ```
 data_600bp/
-└── train/
-    └── POS/
-        ├── ACC/
-        │   ├── CAN/            # Canonical acceptor sequences
-        │   ├── NC/             # Non-canonical acceptor sequences
-        │   └── ADASYN/     # Synthetic acceptor sequences (ADASYN-based)
-        └── DON/
-            ├── CAN/            # Canonical donor sequences
-            ├── NC/             # Non-canonical donor sequences
-            └── ADASYN/     # Synthetic donor sequences (ADASYN-based)
-
+├── train/
+│   ├── NEG/
+│   │   ├── ACC/     # Negative examples near acceptor sites
+│   │   └── DON/     # Negative examples near donor sites
+│   └── POS/
+│       ├── ACC/     # Positive acceptor sites
+│       │   ├── ADASYN/  # Synthetic non-canonical sequences (ADASYN)
+│       │   ├── CAN/     # Canonical sequences
+│       │   └── NC/      # Real non-canonical sequences
+│       └── DON/     # Positive donor sites
+│           ├── ADASYN/  # Synthetic non-canonical sequences (ADASYN)
+│           ├── CAN/     # Canonical sequences
+│           └── NC/      # Real non-canonical sequences
 └── test/
+    ├── NEG/
+    │   ├── ACC/     # Negative examples near acceptor sites
+    │   └── DON/     # Negative examples near donor sites
     └── POS/
-        ├── ACC/
-        └── DON/
+        ├── ACC/     # Positive acceptor sites
+        └── DON/     # Positive donor sites
 ```
 
 Each file in `CAN`, `NC`, and `ADASYN` is a `.txt` file containing a DNA sequence of length 600.
