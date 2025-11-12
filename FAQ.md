@@ -85,5 +85,5 @@ python3 scripts/interpretation/run_shap_logo.py \
 
 Email:
 
-* Khushali Samderiya: [[ksamderi@uccs.edu](mailto:ksamderi@uccs.edu)](mailto:ksamderi@uccs.edu)
-* Prof. Oluwadare: [[ooluwada@uccs.edu](mailto:ooluwada@uccs.edu)](mailto:ooluwada@uccs.edu)
+* Sahil Thapa: [[sahilthapa@my.unt.edu](mailto:sahilthapa@my.unt.edu)](mailto:sahilthapa@my.unt.edu)
+* Prof. Oluwadare: [[Oluwatosin.Oluwadare@unt.edu](mailto:Oluwatosin.Oluwadare@unt.edu)](mailto:Oluwatosin.Oluwadare@unt.edu)
