@@ -35,17 +35,20 @@ python3 run.py [options]
 
 **Example**:
 
+We provide two training modes: “cv” for cross-validation and “final” for final model training. In the final mode, the model automatically generates test results once training is complete.
+
 ```bash
-python3 run.py --three-class \
-  --synthetic_ratio 100 \
-  --sequence_length 600 \
-  --train_dir ./to_zenodo/data_600bp/train \
-  --test_dir ./to_zenodo/data_600bp/test \
+python3 run.py --three_class \
+  --mode final \
+  --synthetic_ratio 5 \
+  --sequence_length 400 \
+  --train_dir ./to_zenodo/data_400bp/train \
+  --test_dir ./to_zenodo/data_400bp/test \
   --model_dir ./trained_model \
   --output_dir ./output \
   --show_progress
 ```
-To evaluate a pretrained 600 bp model, download the model_files archive from Zenodo.
+To evaluate a pretrained 600 bp or 400bp model, download the model_files archive from Zenodo. Note: We have provided the pretrained model, which was trained on sequences of length 600 and 400.
 
 **Arguments**:
 | Flag                          | Description                                                          |
@@ -58,10 +61,12 @@ To evaluate a pretrained 600 bp model, download the model_files archive from Zen
 
 **Example**
 ```bash
-python3 scripts/evaluation/run_evaluation.py \
-  --model_path ./to_zenodo/model_files/best_model_fold_5.h5 \
-  --test_data to_zenodo/data_600bp/test \
-  --out_dir ./my_eval_results \
+```bash
+python3 test.py \
+  --model_path <path_to_model> \
+  --test_dir <path_to_test_data> \
+  --output_dir <path_to_output_directory> \
+  --sequence_length <400 or 600> \
   --show_progress
 ```
 
@@ -146,14 +151,19 @@ python3 scripts/visualization/run_visualization.py \
 * SHAP logo plot: `output/acceptor_shap_logo.png`
 
 **Command**:
-
+To generate PWM Information Logo and Signed SHAP Contribution Logo:
+Example: 
 ```bash
-python3 scripts/interpretation/run_shap_logo.py \
+python3 scripts/interpretation/run_shap_cwm_pwm.py \
   --model models/SpliceRead_model.h5 \
   --data data/train/POS/ACC \
-  --samples 100 \
-  --class_index 1 \
-  --output output/acceptor_shap_logo.png
+  --samples 256 \ 
+  --class_index 0 \
+  --seq_len 400 \
+  --start 190 \
+  --end 210 \
+  --cwm_png output/shap_signed_logo.png \
+  --pwm_info_png output/pwm_info_logo.png
 ```
 
 ---
