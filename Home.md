@@ -27,4 +27,4 @@ For reproducible research, use our Zenodo archive: [https://doi.org/10.5281/zeno
 
 ---
 
-Maintained by the Bioinformatics Lab @ UCCS.
+Maintained by the Bioinformatics Lab @ UNT.
