@@ -61,7 +61,7 @@ cd /workspace/SpliceRead
 
 ## 5. Notes
 
-* **GPU support:** The current Dockerfile is CPU-only. For GPU acceleration, consider using an NVIDIA base image and installing CUDA/cuDNN-compatible TensorFlow versions.
+* **GPU support:** The current Dockerfile supports both CPU and GPU. For GPU acceleration, consider using an NVIDIA base image and installing CUDA/cuDNN-compatible TensorFlow versions.
 * **No requirements.txt:** All dependencies are installed directly via the Dockerfile. No virtualenv or pip install step is needed separately.
 
 ---
